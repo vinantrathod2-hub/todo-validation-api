@@ -1,0 +1,13 @@
+{
+  "name": "todo-validation-api",
+  "version": "1.0.0",
+  "description": "Express To-Do API with request validation middleware for POST /todos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
